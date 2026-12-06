@@ -1,2 +1,6 @@
+User-agent: facebookexternalhit
+User-agent: Facebot
+Allow: /
+
 User-agent: *
 Disallow: /
