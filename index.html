@@ -1,55 +1,77 @@
 <!doctype html>
 <html lang="uk">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#191410">
-<title>Oesnra — Side A</title>
-<style>
-:root{color-scheme:dark;--bg:#191410;--paper:#e9d7b6;--gold:#c8a373;--muted:#b3a28b;--line:#4c4034;--ink:#221a15}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:30px 20px;background:radial-gradient(ellipse at 50% 4%,#392b20 0%,#201914 45%,var(--bg) 80%);color:var(--paper);font-family:Georgia,'Times New Roman',serif}main{width:min(100%,440px);padding:16px 0 12px;text-align:center}.eyebrow,.meta,.foot,.side,.label,.time,.hint{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.eyebrow{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin:0 0 25px}.art{width:min(87vw,330px);aspect-ratio:1.13;margin:0 auto 30px;position:relative;isolation:isolate}.record{position:absolute;width:84%;aspect-ratio:1;right:0;top:3%;border-radius:50%;background:repeating-radial-gradient(circle,#1e1d1b 0px,#242320 1px,#151413 2px,#1b1a18 4px);border:1px solid #554b3d;box-shadow:8px 10px 24px #0007;display:grid;place-items:center;animation:rotate 9s linear infinite;animation-play-state:paused}.playing .record{animation-play-state:running}.record:before{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 25deg,transparent 0deg,#d9bc8830 23deg,transparent 65deg,transparent 155deg,#d9bc8820 204deg,transparent 250deg);pointer-events:none}.label{position:relative;width:35%;aspect-ratio:1;border:1px solid #debd87;border-radius:50%;background:#a67f4e;color:#292016;display:grid;place-content:center;gap:4px;font-size:8px;letter-spacing:.14em}.label:after{content:'';width:5px;height:5px;background:#1a1713;border-radius:50%;position:absolute;left:calc(50% - 2.5px);top:calc(50% - 2.5px)}.label span:first-child{transform:translateY(-8px)}.label span:last-child{transform:translateY(8px)}.sleeve{position:absolute;left:0;top:0;width:78%;aspect-ratio:1;background:linear-gradient(145deg,#8b684b,#523b2b 62%,#38291f);box-shadow:0 12px 30px #0008;border:1px solid #b38d62;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:15px;z-index:2;overflow:hidden}.sleeve:before{content:'';position:absolute;inset:9px;border:1px solid #e4c29175;pointer-events:none}.sleeve .side{position:absolute;top:20px;letter-spacing:.25em;font-size:9px;color:#e3c69d}.sleeve strong{font-size:clamp(34px,10vw,52px);font-weight:normal;font-style:italic;letter-spacing:-.06em;line-height:1.15}.sleeve .rule{height:1px;width:40%;background:#d7ad77;margin:15px 0 12px}.sleeve .small{font-family:system-ui,sans-serif;font-size:9px;letter-spacing:.16em;color:#edcf9f}.sleeve .edition{position:absolute;bottom:19px;font-family:system-ui,sans-serif;letter-spacing:.17em;font-size:8px;color:#dbc098}h1{font-size:clamp(42px,11vw,60px);font-style:italic;letter-spacing:-.045em;font-weight:normal;line-height:1;margin:0 0 10px}.meta{font-size:11px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin:0 0 20px}.dedication{font-size:18px;line-height:1.65;color:var(--paper);margin:0 auto 26px;max-width:320px}.player{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0 15px}.controls{display:flex;align-items:center;justify-content:center;gap:27px;margin-bottom:15px}button{font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.play{width:64px;height:64px;border:0;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;box-shadow:0 4px 20px #0004}.play:hover{background:#e2bf8e}.play svg{width:26px;height:26px}.skip{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--muted)}.skip:hover{color:var(--paper);border-color:var(--gold)}.skip svg{width:19px;height:19px}button:focus-visible,input:focus-visible{outline:2px solid #fff0cd;outline-offset:4px}.timeline{display:flex;flex-direction:column;gap:7px}.seek{width:100%;height:18px;margin:0;accent-color:var(--gold);cursor:pointer}.time{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}.hint{font-size:12px;color:var(--muted);line-height:1.6;margin:11px 0 0;min-height:19px}.foot{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:23px 0 0}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@keyframes rotate{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.record{animation:none}}@media(max-height:700px){body{padding-top:16px;padding-bottom:16px}.art{width:min(75vw,275px);margin-bottom:20px}.eyebrow{margin-bottom:16px}.dedication{margin-bottom:18px}.foot{margin-top:17px}}@media(min-width:700px){main{padding:24px 0}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#241a16">
+  <meta name="description" content="Oesnra. Єдина платівка. Трохи джазу, трохи іронії.">
+  <title>Oesnra · Edition 1/1</title>
+  <link rel="icon" href="./record.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
-<main id="main">
-  <p class="eyebrow">A little record for you</p>
-  <div class="art" aria-hidden="true">
-    <div class="record"><div class="label"><span>OESNRA</span><span>SIDE A</span></div></div>
-    <div class="sleeve"><span class="side">SIDE A · 06/12</span><strong>Oesnra.</strong><span class="rule"></span><span class="small">A LITTLE SWING</span><span class="edition">EDITION 1 / 1</span></div>
-  </div>
-  <h1>Oesnra</h1>
-  <p class="meta">Sophisticated swing · 105 BPM</p>
-  <p class="dedication">Трохи джазу, трохи іронії<br>і дещо з наших розгонів.<br>З Миколаєм, Сашка!</p>
-  <section class="player" aria-label="Музичний плеєр">
-    <audio id="audio" src="song.mp3" preload="metadata"></audio>
-    <div class="controls">
-      <button class="skip" id="back" type="button" aria-label="На початок" title="На початок"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5h2v14H5zM19 5 8 12l11 7z"/></svg></button>
-      <button class="play" id="play" type="button" aria-label="Відтворити" title="Відтворити"><svg id="playIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15L20 12z"/></svg></button>
-      <button class="skip" id="forward" type="button" aria-label="На 10 секунд вперед" title="На 10 секунд вперед"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 8a8 8 0 1 0 1 7M19 3v5h-5"/><path d="M10 10v5m4-5c-1.6 0-1.6 5 0 5s1.6-5 0-5z"/></svg></button>
+  <main class="postcard" id="postcard">
+    <header class="masthead">
+      <a class="wordmark" href="./" aria-label="Oesnra — на початок"><span class="brand-mark" aria-hidden="true">o.</span> A PERSONAL RECORD</a>
+      <span class="edition" lang="en">Edition 1/1</span>
+    </header>
+    <div class="record-layout">
+      <div class="artwork">
+        <div class="record-art" aria-hidden="true">
+          <div class="vinyl"><div class="vinyl-rotor"><div class="vinyl-label"><span>OESNRA</span><i></i><span>SIDE A · 33⅓</span></div></div></div>
+          <div class="sleeve">
+            <div class="sleeve-top"><span>PRIVATE PRESSING</span><span>01</span></div>
+            <span class="sleeve-title">Oesnra<span class="title-period">.</span></span>
+            <span class="sleeve-subtitle">a little swing, just for you</span>
+            <div class="cover-art"><div class="cover-circle"></div><div class="cover-bars"></div></div>
+            <div class="sleeve-bottom"><span>SIDE A</span><span>06<br><b>DEC / 2026</b></span></div>
+          </div>
+        </div>
+        <p class="art-caption"><span class="caption-line"></span> Один запис. Один примірник.</p>
+      </div>
+      <section class="listening-room" aria-labelledby="track-title">
+        <p class="eyebrow"><span class="side-badge" lang="en">SIDE A</span> SOPHISTICATED SWING</p>
+        <h1 id="track-title">Oesnra<span>.</span></h1>
+        <p class="dedication">Трохи джазу, трохи іронії.<br><span>З Миколаєм, Сашка!</span></p>
+        <section class="player" aria-label="Музичний плеєр">
+          <audio id="audio" src="./song.mp3" preload="metadata"></audio>
+          <div class="transport">
+            <div class="transport-buttons">
+              <button class="icon-button skip" id="back" type="button" aria-label="На 10 секунд назад" title="На 10 секунд назад">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8a8 8 0 1 1-1 7M5 3v5h5"/><path d="M9 10v5m5-5c-1.6 0-1.6 5 0 5s1.6-5 0-5z"/></svg>
+              </button>
+              <button class="play-button" id="play" type="button" aria-label="Відтворити" title="Відтворити" aria-controls="audio">
+                <svg id="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15L20 12z"/></svg>
+              </button>
+              <button class="icon-button skip" id="forward" type="button" aria-label="На 10 секунд вперед" title="На 10 секунд вперед">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 8a8 8 0 1 0 1 7M19 3v5h-5"/><path d="M9 10v5m5-5c-1.6 0-1.6 5 0 5s1.6-5 0-5z"/></svg>
+              </button>
+            </div>
+            <span class="play-state" id="play-state">Готова звучати</span>
+          </div>
+          <div class="timeline">
+            <label class="sr-only" for="seek">Позиція відтворення</label>
+            <input id="seek" class="range seek" type="range" min="0" max="1000" value="0" step="1" aria-valuetext="0:00" disabled>
+            <div class="time"><span id="current">0:00</span><span id="duration">–:–</span></div>
+          </div>
+          <div class="player-bottom">
+            <div class="volume-control" id="volume-control">
+              <button class="icon-button mute" id="mute" type="button" aria-label="Вимкнути звук" title="Вимкнути звук" aria-pressed="false">
+                <svg id="volume-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 5-6 4H2v6h3l6 4zM15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/></svg>
+              </button>
+              <label class="sr-only" for="volume">Гучність</label>
+              <input id="volume" class="range volume" type="range" min="0" max="100" value="75" step="1" aria-valuetext="75%">
+              <span class="device-volume" id="device-volume" hidden>Гучність — кнопками пристрою</span>
+            </div>
+          </div>
+          <p class="hint" id="hint" role="status">Найкраще слухати в навушниках.</p>
+        </section>
+      </section>
     </div>
-    <div class="timeline">
-      <label class="sr" for="seek">Позиція відтворення</label>
-      <input id="seek" class="seek" type="range" min="0" max="1000" value="0" step="1" disabled>
-      <div class="time"><span id="current">0:00</span><span id="duration">–:–</span></div>
-    </div>
-    <p class="hint" id="hint" aria-live="polite">Найкраще слухати в навушниках.</p>
-  </section>
-  <p class="foot">06.12.2026 · A little musical postcard</p>
-</main>
-<script>
-const a=document.getElementById('audio'),main=document.getElementById('main'),play=document.getElementById('play'),icon=document.getElementById('playIcon'),seek=document.getElementById('seek'),cur=document.getElementById('current'),dur=document.getElementById('duration'),hint=document.getElementById('hint');
-const fmt=n=>Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'–:–';
-const ready=()=>Number.isFinite(a.duration)&&a.duration>0;
-function update(){cur.textContent=fmt(a.currentTime);dur.textContent=fmt(a.duration);seek.disabled=!ready();if(ready())seek.value=String(Math.round(a.currentTime/a.duration*1000));}
-function state(){const on=!a.paused&&!a.ended;main.classList.toggle('playing',on);play.setAttribute('aria-label',on?'Призупинити':'Відтворити');play.title=on?'Призупинити':'Відтворити';icon.innerHTML=on?'<path d="M7 5h4v14H7zM14 5h4v14h-4z"/>':'<path d="M8 4.5v15L20 12z"/>';}
-play.addEventListener('click',async()=>{if(!a.paused){a.pause();return;}try{if(a.ended)a.currentTime=0;await a.play();hint.textContent='Найкраще слухати в навушниках.';}catch(e){hint.textContent='Запис поки недоступний. Спробуй оновити сторінку.';state();}});
-seek.addEventListener('input',()=>{if(ready())a.currentTime=Number(seek.value)/1000*a.duration;});
-document.getElementById('back').addEventListener('click',()=>{if(ready())a.currentTime=0;});
-document.getElementById('forward').addEventListener('click',()=>{if(ready())a.currentTime=Math.min(a.duration,a.currentTime+10);});
-['loadedmetadata','durationchange','timeupdate','seeked'].forEach(e=>a.addEventListener(e,update));
-['play','pause','ended'].forEach(e=>a.addEventListener(e,state));
-a.addEventListener('error',()=>{hint.textContent='Запис поки недоступний. Спробуй оновити сторінку.';state();});
-</script>
+    <footer class="colophon"><span>06.12.2026</span><span class="footer-note">Маленька музична листівка</span><span lang="en">Made in a single copy</span></footer>
+    <noscript><p class="no-script">Для оформленого плеєра потрібен JavaScript. <a href="./song.mp3">Відкрити запис</a>.</p></noscript>
+  </main>
 </body>
 </html>

@@ -1,12 +1,38 @@
-OESNRA - musical postcard
+OESNRA — персональна музична листівка для Олександри
 
-1. Save your final MP3 as song.mp3 next to index.html.
-2. Open index.html in your browser and check playback.
-3. Create a GitHub repository with a neutral name, e.g. record-side-a-26.
-4. Upload index.html and song.mp3 to the main branch (root folder).
-5. In Settings > Pages, choose Deploy from a branch, main, / (root), Save.
-6. Open the published URL on a phone and test it before sharing.
+Відкрийте index.html у браузері. Аудіозапис запускається лише після натискання Play.
+Зовнішніх бібліотек, шрифтів, запитів до сторонніх сервісів або аналітики немає.
 
-The site has no tracking, external assets or dependencies. It requests search engines not to index it, but it is NOT private: on ordinary GitHub Pages both the page and MP3 are publicly accessible. Do not upload sensitive information if that is a concern.
+Файли сторінки:
+  index.html — вміст і привітання
+  style.css — оформлення та адаптивність
+  script.js — музичний плеєр
+  song.mp3 — наданий аудіозапис
+  record.svg — іконка вкладки
+  robots.txt — прохання до пошукових роботів не індексувати сайт
+  .nojekyll — готова статична публікація на GitHub Pages
 
-The MP3 is not included. The page uses a relative URL, song.mp3. Playback starts on a tap, as mobile browsers generally require. The dedication, title, date and displayed BPM can be edited directly in index.html. The BPM is the intended style, not an audio measurement.
+Плеєр:
+Play/Pause; назад/вперед на 10 секунд; перемотування шкалою; поточний час
+і тривалість; гучність; вимкнення звуку. Усі елементи доступні з клавіатури.
+На iOS, якщо браузер не дозволяє змінювати гучність програмно, сторінка
+показує підказку використовувати кнопки пристрою. Вимкнення звуку доступне.
+При налаштуванні «Зменшення руху» обертання й анімації вимикаються.
+
+iPhone / Safari:
+Верстка залежить від ширини, а не від висоти панелей браузера. Сторінка
+розміщена у звичайному потоці й не переїжджає при зміні висоти вікна.
+Обертання відбувається всередині нерухомої круглої рамки й не змінює
+область прокручування. Враховано safe-area-inset для вирізу та нижнього
+індикатора; масштабування жестом збережено. Мінімальна зона торкання
+кнопок і шкал — 44 px.
+
+GitHub Pages:
+1. Завантажте файли сторінки та song.mp3 у корінь репозиторію,
+   зберігаючи назви, регістр символів і взаємне розташування файлів.
+2. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+3. Перейдіть за отриманою адресою. Збірка чи бекенд не потрібні.
+
+Метатег noindex та robots.txt просять не індексувати сторінку.
+Вони не обмежують доступ: посилання на сторінку й аудіофайл лишаються
+доступними кожному, хто знає адресу.
